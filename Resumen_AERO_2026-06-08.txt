@@ -1,0 +1,49 @@
+
+RESUMEN DE AVANCES - 08/06/2026
+
+API FASTAPI CLIENTES
+- Corregido cliente_repository.py
+- Corregido cliente_service.py
+- criar_cliente() OK
+- atualizar_cliente() OK
+- PUT /clientes/{codigo} funcionando
+
+Campos agregados:
+- operacao (CLI_TIPDOC)
+- desconto_maximo (CLI_DESMAX)
+- limite_credito (CLI_LIMCRE)
+- tabela_preco
+- condicao_pagamento
+- prazo_pagamento
+- fornecedor_divida
+- cidade_sifen
+- dpto_sifen
+- distrito_sifen
+
+Consulta genérica:
+- TAB001
+- CID002
+- DPT001
+- DIS001
+- CON002
+- TIP001
+- FOR001
+- DOC001
+
+Flutter:
+- ConsultaPesquisaScreen funcionando
+- Lupas conectadas
+- Retorno código + descrição
+
+Pendiente:
+1. Resolver carga de sócios
+2. Implementar ApiService.excluirCliente()
+3. Finalizar Operação DOC001
+4. CRUD completo de sócios
+5. Fotos de sócios
+
+Error pendiente:
+Exception: Erro ao carregar sócios
+
+Probar:
+GET /clientes/{codigo}/socios

@@ -1,0 +1,72 @@
+
+# Estado del Proyecto AERO Flutter/FastAPI - Continuar Mañana
+
+## Listo
+- FastAPI funcionando.
+- Consulta genérica creada.
+- Unidades, Marcas, Países y NCM iniciados.
+- ConsultaGenericaScreen creada.
+- Reorganización de carpetas iniciada.
+
+## Estructura objetivo
+
+lib/
+├── screens/
+│   ├── clientes/
+│   ├── consultas/
+│   ├── home/
+│   ├── login/
+│   ├── produtos/
+│   └── servicos/
+├── services/
+├── models/
+├── widgets/
+└── main.dart
+
+## Correcciones pendientes
+
+### main.dart
+
+import 'screens/login/login_screen.dart';
+import 'screens/clientes/clientes_screen.dart';
+import 'screens/home/dashboard_screen.dart';
+
+### login_screen.dart
+
+import '../home/dashboard_screen.dart';
+
+### dashboard_screen.dart
+
+Verificar imports después de mover archivos.
+
+## Campos Producto
+
+PRO_DESING = Descrição em inglês
+PRO_DESPALM = Descrição curta
+PRO_MARCA = Marca
+PRO_PAIS = País
+PRO_UNI = Unidade
+PRO_CFI = NCM
+PRO_CODBAR = Código de barras
+PRO_EMB = Embalagem
+PRO_FOR = Fornecedor
+PRO_CUS = Preço fornecedor
+PRO_VEN = Preço venda
+
+## Checkboxes
+
+PRO_CHK = Ativo
+PRO_PZA = Peça
+PRO_SERVICO = Serviço
+PRO_MAT = Matéria Prima
+PRO_IND = Produção
+
+## Próximo día
+
+1. Terminar imports.
+2. Compilar Flutter.
+3. Implementar FOR001.
+4. Implementar NCM.
+5. Implementar Unidade.
+6. Implementar País.
+7. Guardar todos los campos del producto.

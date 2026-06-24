@@ -1,0 +1,56 @@
+
+# Resumen de avance AERO Flutter/FastAPI - 09/06/2026
+
+## API FastAPI completada hoy
+- Produtos CRUD
+- Ligações
+- Fotos
+- Produto País
+- Logística
+- Fórmulas
+- Ficha Técnica
+- Fornecedores
+
+## Flutter
+### Dashboard
+- Agregado módulo Produtos
+
+### Consulta Produtos
+- produto_consulta_screen.dart
+
+### Produto Detail
+- produto_detail_screen.dart
+- Dados
+- Logística
+- País (en desarrollo)
+
+### Corrección importante
+Cambiar:
+
+Future<List<dynamic>> getProdutoPais()
+
+por:
+
+Future<Map<String, dynamic>?> getProdutoPais()
+
+Campos de Produto País:
+- pais
+- situacao
+- consignado
+- composto
+- estoque_negativo
+- classificacao_servico
+
+No usar:
+- servico_manutencao
+
+Usar:
+- classificacao_servico
+
+## Próximo paso
+1. Completar aba País
+2. Ligações
+3. Fotos
+4. Fórmulas
+5. Ficha Técnica
+6. Fornecedores

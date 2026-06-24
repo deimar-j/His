@@ -1,0 +1,35 @@
+# Estado del proyecto - Aero Retail
+Fecha: 11/06/2026
+
+COMMITS
+API: a52fe4a - avance modulo produtos api
+FLUTTER: f0ed932 - ajustes produtos fotos e configuracao telefone
+
+AVANCES
+- Consulta de productos funcionando
+- Fotos de productos funcionando
+- API de fotos implementada
+- APK generado
+- Soporte emulador y teléfono
+
+CONFIGURACION ACTUAL
+
+static const bool usarTelefone = true;
+
+static const String baseUrlEmulador = 'http://10.0.2.2:8000';
+static const String baseUrlTelefone = 'http://10.11.12.29:8000';
+
+PENDIENTE
+- Resolver SocketException / Permission denied (errno = 13)
+- Verificar AndroidManifest INTERNET permission
+- Generar APK nuevo
+- Login desde teléfono
+- Sistema de actualización automática
+
+COMANDOS
+
+flutter clean
+flutter pub get
+flutter build apk --release
+
+uvicorn main:app --host 0.0.0.0 --port 8000 --reload
